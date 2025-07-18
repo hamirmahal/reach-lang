@@ -12,7 +12,7 @@
   "type": "module",
   "dependencies": {
     "@reach-sh/simulator-client": "0.0.52",
-    "@reach-sh/stdlib": "0.1.10-rc.5"
+    "@reach-sh/stdlib": "0.1.13-rc.3"
   },
   "author": "reach.sh",
   "license": "Apache-2.0",
