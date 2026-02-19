@@ -20,7 +20,7 @@
     "klay": "^2.4.0",
     "lodasync": "^1.0.7",
     "nth-check": "^2.1.1",
-    "prismjs": "^1.27.0",
+    "prismjs": "^1.30.0",
     "react": "^17.0.2",
     "react-code-blocks": "0.0.9-0",
     "react-css-variables": "^2.0.1",
@@ -78,13 +78,13 @@
     "@storybook/manager-webpack5": "^6.4.20",
     "@storybook/node-logger": "^6.4.20",
     "@storybook/preset-create-react-app": "^1.2.0",
-    "@storybook/react": "^6.5.13",
+    "@storybook/react": "^10.2.10",
     "@storybook/testing-library": "^0.0.9",
     "@types/react-cytoscapejs": "^1.2.2",
     "@types/styled-components": "^5.1.24",
     "local-cors-proxy": "^1.1.0",
     "storybook-addon-designs": "^6.2.1",
     "storybook-figma": "^0.1.2",
-    "webpack": "^5.70.0"
+    "webpack": "^5.105.2"
   }
 }
